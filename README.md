@@ -1,6 +1,10 @@
 # CADCraft Skills
 
-[简体中文](README.zh-CN.md) · Version `0.1.0-dev.0` · Apache-2.0
+## v0.1.0-dev.20261227.1
+
+The skills include Chinese task examples, input checks, recovery steps and review criteria. Verify installation, tool availability and the requested output separately.
+
+[简体中文](README.zh-CN.md) · Version `0.1.0-dev.20261227.1` · Apache-2.0
 
 Three independent Agent Skills for creating, inspecting, and delivering CADCraft 2D drawings. They guide an agent to choose an entry point and verify its output; the separate [CADCraft CLI](https://github.com/storytold/cadcraft) performs drawing work. Use this package for precise geometry, a headless file workflow, or an MCP drawing session.
 
@@ -11,7 +15,7 @@ Drawing request → cadcraft-use → cadcraft-cli  → output file → reopen an
 
 | Fact | Current state |
 | --- | --- |
-| Package | `full-aigc-skills/cadcraft-skills`, three skills, development version `0.1.0-dev.0` |
+| Package | `full-aigc-skills/cadcraft-skills`, 12 skills, development version `0.1.0-dev.20261227.1` |
 | Runtime | External `cadcraft-cli`; this package does not install or bundle it |
 | Source baseline | CADCraft source `0.3.0`; inspect the installed CLI for its actual commands |
 | Companion | [`full-aigc-plugins/cadcraft-plugin`](https://github.com/full-aigc-plugins/cadcraft-plugin), which pins copies of these skills |
@@ -37,7 +41,7 @@ npx skills add full-aigc-skills/cadcraft-skills --skill cadcraft-cli
 npx skills add full-aigc-skills/cadcraft-skills --skill cadcraft-mcp
 ```
 
-These coordinates are the intended published location; this local development checkout has no configured Git remote or verified public release. For local use, point your host's skill loader at the desired `skills/<name>/` directory. Install or build the external `cadcraft-cli` using the [upstream CADCraft instructions](https://github.com/storytold/cadcraft), then check it in the agent's environment:
+Use the versioned GitHub prerelease for a reproducible installation. For local use, point your host's skill loader at the desired `skills/<name>/` directory. Install or build the external `cadcraft-cli` using the [upstream CADCraft instructions](https://github.com/storytold/cadcraft), then check it in the agent's environment:
 
 ```sh
 cadcraft-cli --version
@@ -68,7 +72,7 @@ Run `python3 scripts/validate_skills.py` after editing. CI runs the same structu
 
 ## 场景技能开发候选
 
-已增加 6 个领域场景技能及 1 个内嵌编辑器入口。详见 [场景目录](docs/scene-skills.md)。本地未发布候选，不代表全部场景的创作质量已验收。
+已增加 6 个领域场景技能及 1 个内嵌编辑器入口。详见 [场景目录](docs/scene-skills.md)。开发预发布候选，不代表全部场景的创作质量已验收。
 
 ## 绘图场景操作手册
 

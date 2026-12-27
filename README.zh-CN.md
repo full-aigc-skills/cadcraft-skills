@@ -1,6 +1,10 @@
 # CADCraft 技能库
 
-[English](README.md) · 版本 `0.1.0-dev.0` · Apache-2.0
+## v0.1.0-dev.20261227.1
+
+技能补充中文任务、输入检查、失败恢复、脱敏交接和可复核的示例。独立技能的安装、工具可用性与实际任务交付分别核实。
+
+[English](README.md) · 版本 `0.1.0-dev.20261227.1` · Apache-2.0
 
 本库包含三个可独立安装的 Agent Skill，指导智能体创建、检查和交付 CADCraft 二维图纸。技能负责选择入口与验收产物；绘图由独立的 [CADCraft CLI](https://github.com/storytold/cadcraft) 执行。适用于精确几何绘制、无窗口文件任务和 MCP 绘图会话。
 
@@ -11,7 +15,7 @@
 
 | 项目 | 当前状态 |
 | --- | --- |
-| 技能包 | `full-aigc-skills/cadcraft-skills`，三项技能，开发版 `0.1.0-dev.0` |
+| 技能包 | `full-aigc-skills/cadcraft-skills`，12 项技能，开发版 `0.1.0-dev.20261227.1` |
 | 运行依赖 | 外部 `cadcraft-cli`；本库不安装、不内置可执行文件 |
 | 来源基线 | CADCraft 源码 `0.3.0`；实际命令以本机 CLI 为准 |
 | 配套插件 | [`full-aigc-plugins/cadcraft-plugin`](https://github.com/full-aigc-plugins/cadcraft-plugin)，锁定本库技能副本 |
@@ -37,7 +41,7 @@ npx skills add full-aigc-skills/cadcraft-skills --skill cadcraft-cli
 npx skills add full-aigc-skills/cadcraft-skills --skill cadcraft-mcp
 ```
 
-以上坐标是预期发布地址；当前本地开发仓库尚未配置 Git 远端，也没有已核验的公开发行版。本地使用时，按宿主说明把所需的 `skills/<name>/` 目录接入技能加载器。依照 [CADCraft 上游说明](https://github.com/storytold/cadcraft)安装或构建外部 `cadcraft-cli`，再在智能体所在环境检查：
+需要复现时使用对应的 GitHub 预发布标签。本地使用时，按宿主说明把所需的 `skills/<name>/` 目录接入技能加载器。依照 [CADCraft 上游说明](https://github.com/storytold/cadcraft)安装或构建外部 `cadcraft-cli`，再在智能体所在环境检查：
 
 ```sh
 cadcraft-cli --version
@@ -68,7 +72,7 @@ cadcraft-cli info output.dxf
 
 ## 场景技能开发候选
 
-已增加 6 个领域场景技能及 1 个内嵌编辑器入口。详见 [场景目录](docs/scene-skills.md)。本地未发布候选，不代表全部场景的创作质量已验收。
+已增加 6 个领域场景技能及 1 个内嵌编辑器入口。详见 [场景目录](docs/scene-skills.md)。开发预发布候选，不代表全部场景的创作质量已验收。
 
 ## 绘图场景操作手册
 
